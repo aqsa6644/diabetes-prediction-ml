@@ -51,4 +51,4 @@ if(prediction[0] == 0):
 else:
   print("Person is diabetic")
 
-this one?
+
