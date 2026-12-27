@@ -3,7 +3,7 @@
 A beginner machine learning project that uses a Support Vector Machine (SVM) to predict whether a person has diabetes, based on health measurements like glucose level, BMI, and age.
 
 ## 📊 Dataset
-Pima Indians Diabetes Database (via Kaggle).
+[Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) (via Kaggle).
 - 768 patients, 8 health features (pregnancies, glucose, blood pressure, skin thickness, insulin, BMI, diabetes pedigree function, age)
 - All patients are women of Pima Indian heritage, aged 21 or older
 - About 65% of patients are non-diabetic and 35% are diabetic
@@ -52,4 +52,4 @@ Then open the script and run it.
 ## 🧠 What I Learned
 - How to clean and prepare real medical data
 - How to train and evaluate an SVM model
-- Why accuracy alone can be misleading, and why precision and recall matter
+- Why accuracy alone can be misleading in medical problems
